@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Portfolio BTS SIO SISR – ANDEGUE François Régis Vinny</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@500;700&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<canvas id="fond" aria-hidden="true"></canvas>
+<div id="progress" aria-hidden="true"></div>
+
+<!-- ============ EN-TÊTE ============ -->
+<header class="top">
+  <a class="brand" href="#accueil">ANDEGUE <span>F. R. Vinny</span></a>
+  <nav id="menu" aria-label="Navigation principale">
+    <a href="#accueil">Accueil</a>
+    <a href="#entreprise">Entreprise</a>
+    <a href="#etudiant">Étudiant</a>
+    <a href="#cv">CV</a>
+    <a href="#bilan">Bilan</a>
+    <a href="#schema">Schéma</a>
+    <a href="#planning">Planning</a>
+    <a href="#synthese">Synthèse</a>
+    <a href="#realisations">Réalisations</a>
+    <a href="#preuves">Preuves</a>
+    <a href="#documents">Documents</a>
+  </nav>
+  <button id="theme" class="btn-icon" aria-label="Changer de thème">◐</button>
+  <button id="burger" class="btn-icon" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu">☰</button>
+</header>
+
+<main>
+
+<!-- ============ 1. ACCUEIL ============ -->
+<section id="accueil" class="hero">
+  <div class="hero-text">
+    <p class="kicker">BTS SIO option SISR · Stage à distance du 02/11/2026 au 04/12/2026</p>
+    <h1>Mon stage de BTS SIO chez LA MARQUE SARL</h1>
+    <p class="lead">J'ai réalisé <span id="typed" class="typed"></span><span class="caret" aria-hidden="true"></span></p>
+    <div class="cta">
+      <a class="btn" href="#bilan">Ce qui est fait, ce qui reste</a>
+      <a class="btn ghost" href="#cv">Voir mon CV</a>
+    </div>
+  </div>
+
+  <div class="side-col">
+<aside class="panel" aria-label="Avancement du stage">
+      <h2>Avancement du stage</h2>
+      <p class="big" id="semaine">Semaine 1 sur 5</p>
+      <div class="bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i id="barre"></i></div>
+      <p class="small" id="jours"></p>
+      <dl class="stats">
+        <div><dt>Missions terminées</dt><dd id="st-fin">0</dd></div>
+        <div><dt>En cours</dt><dd id="st-cours">0</dd></div>
+        <div><dt>Pas réalisé</dt><dd id="st-venir">0</dd></div>
+        <div><dt>Compétences couvertes</dt><dd id="st-comp">0</dd></div>
+      </dl>
+    </aside>
+    <pre class="term" id="term" aria-label="État des missions"></pre>
+  </div>
+</section>
+
+<!-- ============ 2. L'ENTREPRISE ============ -->
+<section id="entreprise" class="reveal">
+  <h2>L'entreprise : LA MARQUE SARL</h2>
+  <div class="grid2">
+    <dl class="facts card">
+      <dt>Raison sociale</dt><dd>LA MARQUE SARL</dd>
+      <dt>Forme juridique</dt><dd>Société à responsabilité limitée (SARL)</dd>
+      <dt>Ville</dt><dd>Yaoundé, Cameroun</dd>
+      <dt>Dirigeant et tuteur</dt><dd>M. FOUDA Barthélémy Roland, CEO et ingénieur informaticien</dd>
+      <dt>Projets suivis</dt><dd>AlloStage, CAA, LJE, UMAN</dd>
+      <dt>Activité</dt><dd>Management de projets digitaux, transformation numérique, conseil et développement de solutions.</dd>
+      <dt>Site web</dt><dd><a href="https://lamarque.cm/" target="_blank" rel="noopener">lamarque.cm</a></dd>
+    </dl>
+    <div>
+      <img class="logo-ent" src="img/logo-la-marque.png" alt="Logo de LA MARQUE SARL : Rendre le digital accessible, rentable et durable" width="260">
+      <h3>Présentation</h3>
+      <p>LA MARQUE SARL est une société à responsabilité limitée établie à Yaoundé, au Cameroun. L'entreprise accompagne les organisations dans leurs projets digitaux, leur transformation numérique et le développement de solutions adaptées. M. FOUDA Barthélémy Roland, ingénieur informaticien, a encadré mon stage.</p>
+      <p><a href="https://lamarque.cm/" target="_blank" rel="noopener">Découvrir le site officiel de LA MARQUE SARL</a></p>
+      <h3>Besoin exprimé</h3>
+      <p>Une infrastructure système et réseau segmentée, avec filtrage PfSense, annuaire centralisé et accès distants maîtrisés. Le projet CAA concerne un réseau informatique à renforcer.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 3. L'ÉTUDIANT ============ -->
+<section id="etudiant" class="reveal">
+  <h2>L'étudiant</h2>
+  <div class="grid2">
+    <dl class="facts card">
+      <dt>Nom</dt><dd>ANDEGUE</dd>
+      <dt>Prénom</dt><dd>François Régis Vinny</dd>
+      <dt>Formation</dt><dd>BTS SIO, 2<sup>e</sup> année</dd>
+      <dt>Option</dt><dd>SISR : Solutions d'Infrastructure, Systèmes et Réseaux</dd>
+      <dt>Centre de formation</dt><dd><a href="https://ingetis.com/" target="_blank" rel="noopener">INGETIS Paris</a></dd>
+      <dt>Épreuves visées</dt><dd>E4 (gestion du patrimoine informatique) et E5 (production et fourniture de services informatiques)</dd>
+      <dt>N° candidat</dt><dd class="todo">À compléter</dd>
+    </dl>
+    <div>
+      <h3>Présentation</h3>
+      <p>Je suis étudiant en deuxième année de BTS Services Informatiques aux Organisations, option SISR, à <a href="https://ingetis.com/" target="_blank" rel="noopener">INGETIS Paris</a>. Cette option forme à l'installation, à l'administration et à la sécurisation des systèmes et des réseaux d'une organisation.</p>
+      <p>Mon stage de cinq semaines chez LA MARQUE SARL, réalisé à distance, me permet de les mettre en pratique sur un projet complet : segmenter un réseau avec PfSense, centraliser les comptes avec Active Directory et sécuriser les accès distants. Il prépare les épreuves E4 et E5.</p>
+      <p class="todo">À compléter : 2 à 3 phrases sur ta motivation et ton projet après le BTS.</p>
+      <h3>Compétences déjà pratiquées</h3>
+      <!-- Ajoute un <li> par compétence -->
+      <ul class="chips">
+        <li>VLAN et routage inter-VLAN</li><li>NAT</li><li>DHCP et DNS</li><li>Wi-Fi WPA2</li><li>Packet Tracer</li><li>GNS3</li><li>Ubuntu Server</li><li>Bash</li><li>SSH</li><li>VMware</li>
+      </ul>
+      <h3>En apprentissage pendant le stage</h3>
+      <ul class="chips chips-prevu">
+        <li>PfSense</li><li>Active Directory</li><li>Windows Server 2022</li><li>GPO</li><li>ACL NTFS</li><li>FSRM</li><li>OpenVPN</li><li>Draw.io</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CV ============ -->
+<section id="cv" class="reveal">
+  <h2>Mon CV</h2>
+  <div class="cta cv-actions">
+    <a class="btn" href="cv.html" target="_blank" rel="noopener">Ouvrir / imprimer le CV</a>
+  </div>
+  <article id="cv-contenu" class="card cv"></article>
+</section>
+
+<!-- ============ BILAN ============ -->
+<section id="bilan" class="reveal">
+  <h2>Bilan du stage : ce qui est fait et ce qui reste</h2>
+  <p>Cette page présente les deux faces du stage. Elle se base sur le rapport rédigé le 01/12/2026 et sur les fichiers de mon dossier. Une mission n'est comptée comme faite que si une preuve existe dans le dossier.</p>
+  <div class="bilan-stats" id="bilan-stats"></div>
+  <div class="grid2 bilan">
+    <div class="card bilan-fait"><h3>Ce qui a été fait</h3><div id="bilan-fait"></div></div>
+    <div class="card bilan-reste"><h3>Ce qui n'a pas été fait</h3><div id="bilan-reste"></div></div>
+  </div>
+</section>
+
+<!-- ============ 3 bis. CONTEXTE ET SCHÉMA ============ -->
+<section id="schema" class="reveal">
+  <h2>Contexte du stage et architecture cible</h2>
+  <p class="contexte card">
+    <!-- ÉDITER : ce paragraphe résume le stage en quelques lignes -->
+    Stage de 5 semaines réalisé à distance, du 02 novembre au 04 décembre 2026, pour LA MARQUE SARL à Yaoundé, sous la direction de M. FOUDA Barthélémy Roland. Le thème : ingénierie, déploiement et durcissement d'une infrastructure système et réseau segmentée. Le travail suit 6 missions, de l'audit à l'accès distant sécurisé, à raison de 30 à 45 minutes par jour en semaine et d'un laboratoire pratique de 4 heures le week-end. Il prépare les épreuves E4 et E5. Le schéma ci-dessous montre l'architecture visée, et chaque élément indique ce qui est fait et ce qui reste à faire.
+  </p>
+  <div class="schema-box">
+    <div class="schema-wrap">
+      <svg id="schema-svg" viewBox="0 0 760 440" role="img" aria-label="Schéma de l'architecture cible : Internet, PfSense, LAN, DMZ, interconnexion et accès VPN nomade">
+        <g class="liens">
+          <path id="l-wan" d="M170 250 H320"/>
+          <path id="l-vpn" class="tunnel" d="M170 85 C300 85 330 150 385 190"/>
+          <path id="l-lan" d="M450 190 C520 190 520 85 590 85"/>
+          <path id="l-dmz" d="M450 210 H590"/>
+          <path id="l-int" d="M450 230 C520 230 520 345 590 345"/>
+        </g>
+        <g class="paquets">
+          <circle r="5"><animateMotion dur="3s" repeatCount="indefinite"><mpath href="#l-wan"/></animateMotion></circle>
+          <circle r="5"><animateMotion dur="3.4s" repeatCount="indefinite"><mpath href="#l-lan"/></animateMotion></circle>
+          <circle r="5"><animateMotion dur="4s" repeatCount="indefinite"><mpath href="#l-vpn"/></animateMotion></circle>
+        </g>
+        <g class="noeud" data-n="vpn" tabindex="0" role="button"><rect x="20" y="55" width="150" height="60" rx="8"/><text x="95" y="80">Nomade VPN</text><text class="s" x="95" y="102">OpenVPN</text></g>
+        <g class="noeud" data-n="wan" tabindex="0" role="button"><rect x="20" y="220" width="150" height="60" rx="8"/><text x="95" y="245">Internet</text><text class="s" x="95" y="267">WAN</text></g>
+        <g class="noeud fw" data-n="pfsense" tabindex="0" role="button"><rect x="320" y="165" width="130" height="90" rx="8"/><text x="385" y="205">PfSense</text><text class="s" x="385" y="230">Pare-feu · NAT</text></g>
+        <g class="noeud" data-n="lan" tabindex="0" role="button"><rect x="590" y="40" width="150" height="90" rx="8"/><text x="665" y="75">LAN</text><text class="s" x="665" y="100">AD DS · Fichiers</text></g>
+        <g class="noeud" data-n="dmz" tabindex="0" role="button"><rect x="590" y="175" width="150" height="70" rx="8"/><text x="665" y="205">DMZ</text><text class="s" x="665" y="228">Services exposés</text></g>
+        <g class="noeud" data-n="interco" tabindex="0" role="button"><rect x="590" y="300" width="150" height="90" rx="8"/><text x="665" y="335">Interco</text><text class="s" x="665" y="360">Inter-VLAN</text></g>
+      </svg>
+    </div>
+    <div class="schema-info" id="schema-info" aria-live="polite">
+      <h3>Clique sur un élément du schéma</h3>
+      <p>Chaque zone est reliée à une mission du stage.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PLANNING (généré depuis js/data.js, SEMAINES) ============ -->
+<section id="planning" class="reveal">
+  <h2>Planning du stage sur 5 semaines</h2>
+  <p>En semaine : 30 à 45 minutes par jour. Le week-end : un laboratoire pratique de 4 heures. La semaine en cours est mise en valeur automatiquement.</p>
+  <div id="semaines" class="timeline"></div>
+</section>
+
+<!-- ============ 4. TABLEAU DE SYNTHÈSE (généré depuis js/data.js) ============ -->
+<section id="synthese" class="reveal">
+  <h2>Tableau de synthèse des réalisations professionnelles</h2>
+  <p>BTS SIO · Option SISR · INGETIS Paris · Réalisations en milieu professionnel, seconde année. Survole une case pour repérer la ligne et la colonne. Le modèle officiel (.xlsx) de la circulaire est à apporter le jour de l'épreuve.</p>
+  <div class="scroll"><table id="tableau"></table></div>
+</section>
+
+<!-- ============ 5. RÉALISATIONS (générées depuis js/data.js) ============ -->
+<section id="realisations" class="reveal">
+  <h2>Réalisations</h2>
+  <div class="filters" role="group" aria-label="Filtrer par statut">
+    <button class="chip on" data-filtre="tous">Toutes</button>
+    <button class="chip" data-filtre="a-venir">Pas réalisé</button>
+    <button class="chip" data-filtre="en-cours">En cours</button>
+    <button class="chip" data-filtre="termine">Terminées</button>
+  </div>
+  <div id="cartes" class="cards"></div>
+</section>
+
+<!-- ============ PREUVES (générées depuis js/data.js, PREUVES) ============ -->
+<section id="preuves" class="reveal">
+  <h2>Preuves : captures de mes maquettes et de mes tests</h2>
+  <p>Ces captures viennent de mes maquettes Packet Tracer et de mon script Bash. Ce sont des réseaux de laboratoire : elles ne contiennent aucune donnée de LA MARQUE SARL. Clique sur une image pour l'agrandir.</p>
+  <div id="galerie" class="galerie"></div>
+</section>
+
+<!-- ============ 6. DOCUMENTS ============ -->
+<section id="documents" class="reveal">
+  <h2>Documents et livrables du dossier E5</h2>
+  <div class="grid2">
+    <div class="card">
+      <h3 style="margin-top:0">Documents à télécharger</h3>
+      <ul id="docs-liste" class="docs"></ul>
+    </div>
+    <div class="card">
+      <h3 style="margin-top:0">Livrables demandés par la fiche</h3>
+      <ol class="livrables">
+        <li><b>Schéma d'architecture physique et logique</b><br>Fichier source Draw.io ou Visio. <span class="todo">pas encore réalisé</span></li>
+        <li><b>Rapport technique final</b><br>30 à 40 pages. Version en trois chapitres rédigée le 01/12, <span class="todo">à compléter pour les missions 3 à 6</span></li>
+        <li><b>Journal de bord signé</b><br>Le tableau est dans l'annexe B du rapport. <span class="todo">à faire viser par le tuteur</span></li>
+        <li><b>Dossier d'épreuve E5</b><br>Fiches de situation professionnelle. <span class="todo">pas encore réalisé</span></li>
+      </ol>
+      <p class="small">Plan du rapport : chapitre 1, cadre du stage ; chapitre 2, étude préalable et veille ; chapitre 3, réalisation et bilan.</p>
+    </div>
+  </div>
+  <div class="card" style="margin-top:1.5rem">
+    <h3 style="margin-top:0">Pièces administratives de l'épreuve</h3>
+    <ol class="livrables">
+      <li><b>Attestation de stage</b>, avec les dates de début et de fin du stage. <span class="todo">à déposer dans docs/</span></li>
+      <li><b>Tableau de synthèse officiel</b> au modèle de la circulaire nationale (fichier .xlsx), à apporter le jour de l'épreuve. <span class="todo">à déposer dans docs/</span></li>
+    </ol>
+    <p class="small">Aucune adresse IP réelle, aucun mot de passe et aucune donnée interne de LA MARQUE SARL ne doivent figurer dans ces documents.</p>
+  </div>
+</section>
+</main>
+
+<footer>ANDEGUE François Régis Vinny · BTS SIO SISR · INGETIS Paris</footer>
+<div id="lightbox" class="lightbox" hidden><button class="btn-icon" id="lb-fermer" aria-label="Fermer">✕</button><figure><img id="lb-img" alt=""><figcaption id="lb-cap"></figcaption></figure></div>
+<button id="haut" class="btn-icon haut" aria-label="Revenir en haut" hidden>↑</button>
+
+<script src="js/data.js"></script>
+<script src="js/cv.js"></script>
+<script src="js/main.js?v=20261207"></script>
+</body>
+</html>
